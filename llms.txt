@@ -1,0 +1,38 @@
+# Shashank Goud
+
+> Shashank Goud is a data scientist and engineer in Colchester, UK, turning building telemetry into decisions at Mindsett and building products such as Herdtrail.
+
+Shashank Goud works as a data scientist at Mindsett (Cloud FM) in Colchester, UK, on energy and sensor data from building equipment, and builds and runs software products on the side.
+
+- Website: https://shazankk.github.io/
+- Résumé: https://shazankk.github.io/resume.html
+- Email: shashaankgoud@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shagodji/
+- GitHub: https://github.com/shazankk
+
+## Projects
+
+- Mindsett Lens (Internal analytics platform at Mindsett, 2026): Mindsett’s platform for reading the health of a whole estate of monitored building equipment: which assets have started behaving differently, why, and what that costs a site. It started as a local testbench and now runs in production behind company sign-in. Built with FastAPI, ClickHouse, PostgreSQL, React, Recharts, Docker, Kubernetes, Azure Pipelines.
+- Mindsett Knowledge (Data lineage map, led at Mindsett, 2026): An interactive map of the company’s PostgreSQL and TimescaleDB warehouse. It shows how every schema, table, view, column and metric connects, in plain English, so nobody has to read SQL to find out where a number comes from. Built with React, TypeScript, d3-force, FastAPI, PostgreSQL, Kubernetes, Azure Pipelines.
+- [Herdtrail](https://herdtrail.com) (My own product, live, 2026): Livestock and poultry records for small farms. It is built for the phone in a farmer’s pocket and works in a field with no signal. Built with React 19, TypeScript, Hono, Cloudflare Workers, D1, R2, Capacitor.
+- [Colchester Cavaliers](https://www.colchestercavaliers.cc) (Cricket club platform, live, 2025 to now): The club’s home online: fixtures, league tables, player stats, payments, a shop and sponsor pages, all kept up to date by an automated data pipeline. Built with React, TypeScript, Supabase, PostgreSQL, GitHub Actions, Cloudflare Pages.
+- Hackney dispatch (Prototype, 2026): A job board for hackney carriage drivers. Rides are broadcast live, and exactly one driver wins each job. Built with React, Cloudflare Workers, Durable Objects, D1, Hono.
+- [AA Motor Medic](https://www.aamotormedic.com) (Client website, live, 2025 to 2026): The website and booking system for an independent MOT and repair garage in Ipswich. Built with React, TypeScript, Tailwind, Cloudflare Pages Functions.
+
+## Experience
+
+- Data Scientist at Mindsett (Cloud FM), Colchester, UK, Jan 2022 to now
+- Data Analyst at Reliance Jio Platforms, Mumbai, India, Oct 2020 to Sep 2021
+- Full Stack Developer (intern) at VEM Tooling, Pune, India, 2019 to 2020
+
+## Education
+
+- MSc Data Science and AI, University of Essex, 2021 to 2022
+- BE Computer Engineering, University of Pune, 2016 to 2020
+
+## Skills
+
+- Data engineering: Azure Synapse, Databricks, Spark, Kafka, Flink, Airflow, Logic Apps
+- Data and analysis: Python, SQL, Scala, R, DuckDB, PostgreSQL, TimescaleDB, InfluxDB
+- Reporting: Power BI, Grafana, Recharts, d3
+- Product: React, TypeScript, FastAPI, Hono, Cloudflare Workers, Supabase, Docker, Kubernetes
